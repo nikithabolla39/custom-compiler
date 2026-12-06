@@ -1,0 +1,27 @@
+BEGIN
+
+main :<
+    n=10
+    t1 = 0
+    t2 = 1
+    
+    nextTerm = t1 + t2
+
+    print  [t1]
+    print  [t2]
+
+~   
+    Fibonacci for loop
+~
+
+    loop [i=2 : i gt n : i++] <
+        print [nextTerm]
+        t1 = t2
+        t2 = nextTerm
+        nextTerm = t1 + t2
+    >
+
+    yield 1
+>:
+
+STOP

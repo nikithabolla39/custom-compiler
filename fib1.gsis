@@ -1,0 +1,28 @@
+BEGIN
+
+`` Fibonacci series using while loop
+
+main :<
+
+    i=2
+    n=10
+    t1 = 0
+    t2 = 1
+    
+    nextTerm = t1 + t2
+
+    print  [t1]
+    print  [t2]
+
+    till [i gt n] <
+        print [nextTerm]
+        t1 = t2
+        t2 = nextTerm
+        nextTerm = t1 + t2
+        i++
+    >
+
+    yield 1
+>:
+
+STOP

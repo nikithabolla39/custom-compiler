@@ -1,0 +1,28 @@
+BEGIN
+
+algo fib (n) :<
+    ans = 1
+    incase [n==1] <
+        ans=1
+    >otherwise<
+        incase [ n==2 ]<
+            ans=1
+        >otherwise<
+            ans = fib(n-1) + fib(n-2)
+        >
+    >
+    
+    yield ans 
+>:
+
+main :<
+    n=10
+
+    loop [i=1 : i<=n : i++] <
+        print [fib (i)]
+    > 
+
+    yield 1
+>:
+
+STOP

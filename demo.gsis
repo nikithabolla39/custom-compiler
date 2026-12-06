@@ -1,0 +1,20 @@
+BEGIN
+
+class A{
+    x = 4
+    y = 5
+    dataend
+}
+classend
+main :<
+    x = 3
+    y = 5
+    print [x]
+
+    a = A() 
+    a.x = 2
+    print [x]
+    yield 1
+>:
+
+STOP

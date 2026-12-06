@@ -1,0 +1,29 @@
+BEGIN
+
+`` Arithmetic Operators
+
+main :<
+
+    a = 9
+    b = 4
+    
+    
+    c = a+b
+    print [c]
+
+    c = a-b
+    print [c]
+
+    c = a*b
+    print [c]
+
+    c = a/b
+    print [c]
+
+    c = a%b
+    print [c]
+
+    yield 1
+>:
+
+STOP
